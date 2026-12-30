@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Phone Camera</string>
+    <string name="switch_camera">Switch camera</string>
+    <string name="connection_info">Address: %1$s\nCode: %2$s</string>
+    <string name="camera_denied">Allow camera access in Settings, then reopen.</string>
+    <string name="no_network">not found (connect to Wi-Fi)</string>
+</resources>
